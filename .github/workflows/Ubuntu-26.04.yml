@@ -85,7 +85,8 @@ jobs:
           pwd
           ls -la
 
-      - name: SSH Debug (tmate)
+      - name: SSH Debug (Upterm)
         uses: lhotari/action-upterm@v1
         with:
-          limit-access-to-actor: false
+          wait-timeout-minutes: 360
+          limit-access-to-actor: true
